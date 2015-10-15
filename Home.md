@@ -6,19 +6,29 @@ topic/localization in this fork of OpenHRP-3 which allows to recompile Collision
 1. Clone the repository with the branch topic/localization in a separate folder, typically $HOME/Downloads
 
     cd $HOME/Downloads
+
     git clone https://github.com/olivier-stasse/openhrp3.git
+
     cd openhrp3
 
 2. Compile the repository
+
     mkdir build
+
     cd build
+
     cmake ..
+
     make
 
 3. After verifying that openhrp-collision-detector has been compiled, make a copy in grx folder after backing up the one provided by grx:
+
     cd bin
+
     cp ./openhrp-collision-detector /opt/grx/bin/openhrp-collision-detector-hacked
+
     mv /opt/grx/bin/openhrp-collision-detector /opt/grx/bin/openhrp-collision-detector-backup
+
     ln -s /opt/grx/bin/openhrp-collision-detector-hacked /opt/grx/bin/openhrp-collision-detector
 
 4. 
