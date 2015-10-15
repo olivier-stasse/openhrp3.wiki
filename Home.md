@@ -31,4 +31,25 @@ topic/localization in this fork of OpenHRP-3 which allows to recompile Collision
 
     ln -s /opt/grx/bin/openhrp-collision-detector-hacked /opt/grx/bin/openhrp-collision-detector
 
-4. 
+4. Compilation of the client 
+
+    cd ../../server/CollisionDetector/test-client-localization/
+
+    make
+
+5. Start Eclipse, if you have already start it, close it to reload openhrp-collision-detector
+
+6. Launch the simulation
+
+7. Launch the test client:
+     ./test-client
+
+8. Launch the script to have the robot walking in a different terminal:
+  
+     cd /opt/grx/YOURROBOT/script
+
+
+    ./sample.py
+
+9. You should see the position and the orientation displayed in the terminal where test-client has been launched.
+   
